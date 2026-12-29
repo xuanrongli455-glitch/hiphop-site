@@ -1046,3 +1046,14 @@ a.track-play { display: inline-grid; place-items: center; text-decoration: none;
 @media (prefers-reduced-motion: reduce) {
   .gx-btn-wave, .gx-btn-wave::after, .gx-btn-wave::before, .gx-btn-glow, .gx-btn-glow .gx-glow-blob, .gx-loader-bars span { animation: none !important; transition: none !important; }
 }
+
+/* 中英切换（2026-12-29） */
+.lang-switch{display:flex;align-items:center;gap:2px;flex-shrink:0;margin-left:10px;font-family:var(--font-mono);font-size:13px;font-weight:700}
+.lang-btn{background:none;border:0;color:inherit;cursor:pointer;padding:6px 4px;font:inherit;opacity:.55;white-space:nowrap}
+.lang-btn.active{opacity:1;text-decoration:underline;text-underline-offset:3px}
+.lang-sep{opacity:.4}
+.goog-te-banner-frame{display:none !important}
+body{top:0 !important}
+#google_translate_element{display:none !important}
+.goog-tooltip,.goog-tooltip:hover{display:none !important}
+.goog-text-highlight{background:none !important;box-shadow:none !important}
