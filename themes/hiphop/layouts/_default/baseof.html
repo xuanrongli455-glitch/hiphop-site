@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-cn">
+<html lang="{{ .Site.Language.Lang }}">
 <head>
   {{ partial "head.html" . }}
 </head>
@@ -13,7 +13,7 @@
   {{ end }}
   {{ partial "easter-egg.html" . }}
   {{ if not .IsHome }}
-  <button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+  <button class="to-top" id="toTop" aria-label="{{ if eq .Site.Language.Lang "en" }}Back to top{{ else }}回到顶部{{ end }}">↑</button>
   {{ end }}
   {{ with .Site.Params.knocketScriptSrc }}
   <script async src="{{ . }}"></script>

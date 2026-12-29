@@ -1,8 +1,47 @@
 baseURL: "https://hiphopnote.com/"
-languageCode: "zh-cn"
 defaultContentLanguage: "zh-cn"
-title: "HIPHOP NOTE · 嘻哈笔记"
+defaultContentLanguageInSubdir: false
+hasCJKLanguage: true
 theme: "hiphop"
+
+languages:
+  zh-cn:
+    label: "中文"
+    locale: "zh-cn"
+    title: "HIPHOP NOTE · 嘻哈笔记"
+    weight: 1
+    params:
+      description: "说唱 / 街舞 / 潮流文化中文资讯站"
+  en:
+    label: "English"
+    locale: "en"
+    title: "HIPHOP NOTE"
+    weight: 2
+    params:
+      description: "Rap / street dance / street culture — news, new music and underground picks"
+    menu:
+      main:
+        - name: News
+          url: /en/news/
+          weight: 10
+        - name: New Music
+          url: /en/music/
+          weight: 20
+        - name: Underground
+          url: /en/underground/
+          weight: 25
+        - name: Artists/Labels
+          url: /en/artists/
+          weight: 30
+        - name: Events
+          url: /en/events/
+          weight: 40
+        - name: Lab
+          url: /en/lab/
+          weight: 45
+        - name: About
+          url: /en/about/
+          weight: 50
 
 params:
   description: "说唱 / 街舞 / 潮流文化中文资讯站"

@@ -1049,7 +1049,7 @@ a.track-play { display: inline-grid; place-items: center; text-decoration: none;
 
 /* 中英切换（2026-12-29） */
 .lang-switch{display:flex;align-items:center;gap:2px;flex-shrink:0;margin-left:10px;font-family:var(--font-mono);font-size:13px;font-weight:700}
-.lang-btn{background:none;border:0;color:inherit;cursor:pointer;padding:6px 4px;font:inherit;opacity:.55;white-space:nowrap}
+.lang-btn{background:none;border:0;color:inherit;cursor:pointer;padding:6px 4px;font:inherit;opacity:.55;white-space:nowrap;text-decoration:none}
 .lang-btn.active{opacity:1;text-decoration:underline;text-underline-offset:3px}
 .lang-sep{opacity:.4}
 .goog-te-banner-frame{display:none !important}

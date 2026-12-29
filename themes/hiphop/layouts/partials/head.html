@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add('js');</script>
-<title>{{ if .IsHome }}{{ .Site.Title }} — 说唱 / 街舞 / 潮流文化{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+<title>{{ if .IsHome }}{{ .Site.Title }} — {{ if eq .Site.Language.Lang "en" }}Rap / Street Dance / Street Culture{{ else }}说唱 / 街舞 / 潮流文化{{ end }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
 <style>
 @font-face {

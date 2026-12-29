@@ -1,11 +1,12 @@
 {{ define "main" }}
+{{ $isEn := eq .Site.Language.Lang "en" }}
 <article class="article lyrics-page">
   <div class="wrap article-wrap">
     <p class="eyebrow eyebrow-back reveal"><a href="{{ .Parent.RelPermalink }}">← {{ .Parent.Title }}</a></p>
     <h1 class="article-title reveal">{{ .Title }}</h1>
     <div class="article-meta reveal">
       <span>{{ .Date.Format "2006-01-02" }}</span>
-      <span>·</span><span>{{ .ReadingTime }} 分钟阅读</span>
+      <span>·</span><span>{{ if $isEn }}{{ .ReadingTime }} min read{{ else }}{{ .ReadingTime }} 分钟阅读{{ end }}</span>
       {{ with .Params.tags }}<span>·</span>{{ range . }}<span class="chip">{{ . }}</span>{{ end }}{{ end }}
       {{ with .Params.score }}<span class="score score-sm" title="本站评分">{{ . }}</span>{{ end }}
     </div>
@@ -48,8 +49,8 @@
       {{ .Content }}
     </div>
     <nav class="article-nav">
-      {{ with .PrevInSection }}<a class="anav prev" href="{{ .RelPermalink }}"><small>← 上一篇</small><strong>{{ .Title }}</strong></a>{{ end }}
-      {{ with .NextInSection }}<a class="anav next" href="{{ .RelPermalink }}"><small>下一篇 →</small><strong>{{ .Title }}</strong></a>{{ end }}
+      {{ with .PrevInSection }}<a class="anav prev" href="{{ .RelPermalink }}"><small>← {{ if $isEn }}Previous{{ else }}上一篇{{ end }}</small><strong>{{ .Title }}</strong></a>{{ end }}
+      {{ with .NextInSection }}<a class="anav next" href="{{ .RelPermalink }}"><small>{{ if $isEn }}Next{{ else }}下一篇{{ end }} →</small><strong>{{ .Title }}</strong></a>{{ end }}
     </nav>
   </div>
 </article>

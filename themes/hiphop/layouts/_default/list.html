@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{ $isEn := eq .Site.Language.Lang "en" }}
 <section class="page-head">
   <span class="page-watermark" aria-hidden="true">{{ .Section | upper }}</span>
   <div class="wrap">
@@ -25,7 +26,7 @@
         <div class="card-body">
           {{ with .Params.tags }}<span class="chip">{{ index . 0 }}</span>{{ end }}
           <h3>{{ .Title }}</h3>
-          <p class="card-meta">{{ .Date.Format "2006-01-02" }} · {{ .ReadingTime }} 分钟阅读</p>
+          <p class="card-meta">{{ .Date.Format "2006-01-02" }} · {{ if $isEn }}{{ .ReadingTime }} min read{{ else }}{{ .ReadingTime }} 分钟阅读{{ end }}</p>
           {{ with .Description }}<p class="card-desc">{{ . }}</p>{{ end }}
         </div>
       </a>
@@ -34,7 +35,7 @@
     </div>
     {{ $shown := 0 }}{{ range .Pages }}{{ $isIdx := false }}{{ with .File }}{{ if eq .BaseFileName "_index" }}{{ $isIdx = true }}{{ end }}{{ end }}{{ if not $isIdx }}{{ $shown = add $shown 1 }}{{ end }}{{ end }}
     {{ if eq $shown 0 }}
-    <p class="hint">内容筹备中，敬请期待。</p>
+    <p class="hint">{{ if $isEn }}Nothing here yet — check back soon.{{ else }}内容筹备中，敬请期待。{{ end }}</p>
     {{ end }}
   </div>
 </section>
