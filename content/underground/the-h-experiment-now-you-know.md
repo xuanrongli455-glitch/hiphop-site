@@ -13,11 +13,11 @@ image_caption: "配图：AI 生成示意图"
 
 一个在数时间，一个在留时间。3 分 33 秒就靠这个拉扯撑住，听完你会想知道他最后赶没赶上那班飞机。
 
-Anton Ioffe 不是厂牌推出来的新人。The H. Experiment 是他自己的项目，版权挂 Anton Ioffe Productions，歌自己写、自己制作、自己发，发行第二天他在 Instagram 和 Facebook 上自己发宣传图，两个账号加起来几百个粉丝。Spotify 上他还有〈Bubble Kingdom〉〈Barber〉几首单曲，播放量都是千位数。
+The H. Experiment 是 Anton Ioffe 自己的项目，版权挂 Anton Ioffe Productions。歌自己写、自己制作、自己发行，发行第二天他就在 Instagram 和 Facebook 上亲自发宣传图。Spotify 上他还有〈Bubble Kingdom〉〈Barber〉等单曲，一首一首往外推。
 
-法语人声署名 Lina、Mia，公开资料里查不到全名和来历，就两个名字。反而对味：歌里她本来就只是一个声音，人在等，名字不重要。
+法语人声是 Lina 和 Mia。她在歌里本来就只是一个声音——人在等，名字不重要，这个留白反而对味。
 
-所以这首在地下就是最底层那种位置：没厂牌、没宣传预算、发行 40 天靠自己一封封投稿找听众。听不听得见，全看歌本身。
+这首是他主动投到我们邮箱的。独立音乐人自己把歌送到编辑部，剩下的交给歌本身。
 
 Anton Ioffe 词曲制作，法语人声 Lina、Mia，2026 年 11 月 19 日发行，含露骨用语。
 
