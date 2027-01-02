@@ -9,7 +9,7 @@ image_caption: "King from Dallas (photo provided by the artist)"
 
 The Making of a King opens with "The Journey," six minutes and fifteen seconds of it. It closes with "My Last Will & Testament (Love, Daddy)."
 
-A debut album that starts with a departure and ends with a will. In between, King from Dallas lays out the people, places and choices that shaped him in Dallas, one track at a time: "One City, Many Stories," "Grandma, Save Me a Seat," "Where the Good Women Go." He points new listeners to track seven, "Where the Good Women Go," first, then back to the opener.
+A debut album that starts with a departure and ends with a will. In between, King from Dallas lays out the people, places and choices that shaped him in Dallas, one track at a time: "One City, Many Stories," "Grandma, Save Me a Seat," "Where the Good Women Go." Start with track seven, "Where the Good Women Go," then go back to the opener.
 
 Eighteen Southern rap tracks, not a single featured artist. Michael J. Davis produced and wrote every song, so the voice never changes hands — this is his account to settle, and he settles it himself.
 

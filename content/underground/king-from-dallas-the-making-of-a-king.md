@@ -9,7 +9,7 @@ image_caption: "King from Dallas（艺人提供）"
 
 《The Making of a King》第一首叫〈The Journey〉，6 分 15 秒。最后一首叫〈My Last Will & Testament (Love, Daddy)〉——我的遗嘱，落款是爸爸。
 
-一张首专，开头是出发，结尾是遗嘱。中间 16 首，King from Dallas 把在达拉斯遇见的人、走过的地方和做过的选择一首一首摆出来：〈One City, Many Stories〉、〈Grandma, Save Me a Seat〉、〈Where the Good Women Go〉。他推荐先听第 7 首〈Where the Good Women Go〉，再回头听开场。
+一张首专，开头是出发，结尾是遗嘱。中间 16 首，King from Dallas 把在达拉斯遇见的人、走过的地方和做过的选择一首一首摆出来：〈One City, Many Stories〉、〈Grandma, Save Me a Seat〉、〈Where the Good Women Go〉。先听第 7 首〈Where the Good Women Go〉，再回头听开场。
 
 18 首南方说唱，一个客座艺人没有。制作和词曲全是 Michael J. Davis 一个人，声音从头到尾不换手——这张专辑讲的是他自己的账，就自己算完。
 
