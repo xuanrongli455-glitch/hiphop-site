@@ -7,13 +7,13 @@ image: "data:image/webp;base64,UklGRlY9AABXRUJQVlA4IEo9AAAwCAKdASoQAhACPm0ylEckI
 image_caption: "King from Dallas (photo provided by the artist)"
 ---
 
-The Making of a King opens with "The Journey," six minutes and fifteen seconds of it. It closes with "My Last Will & Testament (Love, Daddy)."
+"The Journey" runs six minutes and fifteen seconds, and it doesn't feel like an intro. It feels like a man sitting down to tell it from the beginning. By the last track, he lays it all out in the title: "My Last Will & Testament (Love, Daddy)."
 
-A debut album that starts with a departure and ends with a will. In between, King from Dallas lays out the people, places and choices that shaped him in Dallas, one track at a time: "One City, Many Stories," "Grandma, Save Me a Seat," "Where the Good Women Go." Start with track seven, "Where the Good Women Go," then go back to the opener.
+A debut album that opens with a departure and closes with a will. The sixteen songs in between are the life King from Dallas lived in Dallas: one city, many stories; and "Where the Good Women Go," the kind of question you only ask when you can't sleep. Start with that one, track seven, then go back to the opener — you'll hear how he got here.
 
-Eighteen Southern rap tracks, not a single featured artist. Michael J. Davis produced and wrote every song, so the voice never changes hands — this is his account to settle, and he settles it himself.
+Eighteen Southern rap tracks, not a single guest. Michael J. Davis produced and wrote every song, so the voice never changes hands. This is his account to settle, and he settles it himself, page by page.
 
-The titles are full of family: "Grandma, Save Me a Seat" asks his grandmother to keep him a seat, and the closing will is signed "Daddy." A man who grew up in Dallas, turning the words said at home into eighteen songs, one by one.
+What stays with you is how much family is in the titles. "Grandma, Save Me a Seat" — one line and you can see it: a chair kept for him at the table, in church, at the funeral. Then the closing will, signed "Daddy." A man who grew up in Dallas, turning the words said at home into eighteen songs.
 
 The Making of a King by King from Dallas, released December 4, 2026.
 

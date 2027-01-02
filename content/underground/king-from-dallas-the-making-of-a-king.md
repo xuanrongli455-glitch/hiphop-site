@@ -7,13 +7,13 @@ image: "data:image/webp;base64,UklGRlY9AABXRUJQVlA4IEo9AAAwCAKdASoQAhACPm0ylEckI
 image_caption: "King from Dallas（艺人提供）"
 ---
 
-《The Making of a King》第一首叫〈The Journey〉，6 分 15 秒。最后一首叫〈My Last Will & Testament (Love, Daddy)〉——我的遗嘱，落款是爸爸。
+第一首〈The Journey〉一放就是 6 分 15 秒，不像开场，像一个人坐下来，把话从头说起。说到最后一首，歌名直接摊开了：〈My Last Will & Testament (Love, Daddy)〉——我的遗嘱，爱你的爸爸。
 
-一张首专，开头是出发，结尾是遗嘱。中间 16 首，King from Dallas 把在达拉斯遇见的人、走过的地方和做过的选择一首一首摆出来：〈One City, Many Stories〉、〈Grandma, Save Me a Seat〉、〈Where the Good Women Go〉。先听第 7 首〈Where the Good Women Go〉，再回头听开场。
+一张首专，开头是出发，结尾是遗嘱。中间那 16 首，是 King from Dallas 在达拉斯活过的日子：一座城，许多故事〈One City, Many Stories〉；好女人都去哪了〈Where the Good Women Go〉，问得像半夜睡不着的人才会问的问题。先听第 7 首这首，听完再回头听开场，你就知道他这一路是怎么走过来的。
 
-18 首南方说唱，一个客座艺人没有。制作和词曲全是 Michael J. Davis 一个人，声音从头到尾不换手——这张专辑讲的是他自己的账，就自己算完。
+18 首南方说唱，一个客人没有。制作、词曲全是 Michael J. Davis 一个人，声音从头到尾不换手。这张专辑讲的是他自己的账，账本摊在桌上，他自己一页一页算完。
 
-歌名里全是家里人：〈Grandma, Save Me a Seat〉请奶奶留个座，最后一首遗嘱落款是爸爸。一个在达拉斯长大的人，把家里的话一句一句唱成了 18 首。
+最动人的是歌名里全是家里人。〈Grandma, Save Me a Seat〉，奶奶，给我留个座——就这一句，画面就有了：饭桌边、教堂里、葬礼上，总有一把椅子是留给他的。到了最后一首，遗嘱的落款是爸爸。一个在达拉斯长大的人，把家里说过的话，一句一句唱成了 18 首。
 
 King from Dallas《The Making of a King》，2026 年 12 月 4 日发行。
 
