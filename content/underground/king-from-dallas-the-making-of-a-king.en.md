@@ -13,6 +13,8 @@ A debut album that starts with a departure and ends with a will. In between, Kin
 
 Eighteen Southern rap tracks, not a single featured artist. Michael J. Davis produced and wrote every song, so the voice never changes hands — this is his account to settle, and he settles it himself.
 
+He sent this album to our inbox himself. Then he double-checked us: when we wrote back asking for credits and a photo, he first emailed the address listed on our site to confirm the reply really came from HIPHOP NOTE, and only then sent the track-by-track credits and his portrait. Careful, like a man who settles his own accounts — which is what the songs do.
+
 The Making of a King by King from Dallas, released December 4, 2026.
 
 [Listen on Amazon Music](https://music.amazon.com/albums/B0HV29T94Y)
